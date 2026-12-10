@@ -1,56 +1,92 @@
 # Khayden Roberts
 
-**Building technology at the intersection of AI, music, and creativity.**
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:312E81,100:0891B2&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:111827,50:312E81,100:0891B2\&height=3\&section=header)" width="100%" /> \</p>
 
-Full-stack engineer focused on building ambitious products, intelligent systems, and experiences that bring technology closer to people.
+\<h3 align="center">Building technology at the intersection of AI, music, and creativity.\</h3>
 
-### Currently Building
+\<p align="center">   Full-stack engineer building ambitious products, intelligent systems,\<br/>   and experiences that bring technology closer to people. \</p>
 
-**01 / Braindance Discovery**
+\<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-AI%20%26%20ENGINEERING-7C3AED?style=flat-square](https://img.shields.io/badge/FOCUS-AI%20%26%20ENGINEERING-7C3AED?style=flat-square)" />   \<img src="[https://img.shields.io/badge/BUILDING-CREATIVE%20TECH-0891B2?style=flat-square](https://img.shields.io/badge/BUILDING-CREATIVE%20TECH-0891B2?style=flat-square)" />   \<img src="[https://img.shields.io/badge/BASED%20IN-USA-334155?style=flat-square](https://img.shields.io/badge/BASED%20IN-USA-334155?style=flat-square)" /> \</p>
 
-An interactive music discovery platform built around DJ sets, underground sounds, and musical exploration. Making it easier to discover mixes, revisit moments, and build a personal connection with music.
+---
 
-**02 / Braindance Studio**
+## ✳ Currently Building
 
-A creative editing platform helping DJs, promoters, and labels transform long-form DJ footage into short-form content. Building tools that simplify editing, discovery, and content creation.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-### Engineering Interests
+\<h3>01 / Braindance Discovery\</h3>
 
-AI Infrastructure · Distributed Systems · Full-Stack Development · Product Engineering · Creative Technology
+\<img src="[https://img.shields.io/badge/MUSIC-DISCOVERY-7C3AED?style=flat-square](https://img.shields.io/badge/MUSIC-DISCOVERY-7C3AED?style=flat-square)" />
 
-### Tech Stack
+An interactive music discovery platform built around DJ sets, underground sounds, and musical exploration.
+
+Making it easier to discover mixes, revisit moments, and build a personal connection with music.
+
+\</td> \<td width="50%" valign="top">
+
+\<h3>02 / Braindance Studio\</h3>
+
+\<img src="[https://img.shields.io/badge/CREATIVE-TOOLS-0891B2?style=flat-square](https://img.shields.io/badge/CREATIVE-TOOLS-0891B2?style=flat-square)" />
+
+A creative editing platform helping DJs, promoters, and labels transform long-form DJ footage into short-form content.
+
+Building tools that simplify editing, discovery, and content creation.
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## ⚡ Engineering Interests
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/AI_Infrastructure-7C3AED?style=flat-square](https://img.shields.io/badge/AI_Infrastructure-7C3AED?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Distributed_Systems-0891B2?style=flat-square](https://img.shields.io/badge/Distributed_Systems-0891B2?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Full--Stack_Development-2563EB?style=flat-square](https://img.shields.io/badge/Full--Stack_Development-2563EB?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Product_Engineering-DB2777?style=flat-square](https://img.shields.io/badge/Product_Engineering-DB2777?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Creative_Technology-0D9488?style=flat-square](https://img.shields.io/badge/Creative_Technology-0D9488?style=flat-square)" />
+\</p>
+
+## 🛠 Tech Stack
 
 **Languages**
 
-![Rust](https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB)
-![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=rust,python,ts,js](https://skillicons.dev/icons?i=rust,python,ts,js)" />
+\</p>
 
 **Frameworks & Infrastructure**
 
-![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![AWS](https://img.shields.io/badge/AWS-111111?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
-![Azure](https://img.shields.io/badge/Azure-111111?style=flat-square&logo=microsoftazure&logoColor=0078D4)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-111111?style=flat-square&logo=cloudflare&logoColor=F38020)
-![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs,aws,azure,cloudflare,vercel](https://skillicons.dev/icons?i=react,nextjs,nodejs,aws,azure,cloudflare,vercel)" />
+\</p>
 
 **Data & Storage**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Supabase](https://img.shields.io/badge/Supabase-111111?style=flat-square&logo=supabase&logoColor=3FCF8E)
-![SQLite](https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite&logoColor=003B57)
-![MySQL](https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=4479A1)
-![Neo4j](https://img.shields.io/badge/Neo4j-111111?style=flat-square&logo=neo4j&logoColor=008CC1)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,supabase,sqlite,mysql,neo4j](https://skillicons.dev/icons?i=postgres,supabase,sqlite,mysql,neo4j)" />
+\</p>
 
 ---
 
-### Connect
+## 🌐 Connect
 
-[LinkedIn](https://linkedin.com/in/khayden-roberts-5783b32b5/) · [Email](mailto:Khaydenroberts22@gmail.com)
+\<p>
+&#x20; \<a href="[https://linkedin.com/in/khayden-roberts-5783b32b5/](https://linkedin.com/in/khayden-roberts-5783b32b5/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:Khaydenroberts22\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Say_Hello-7C3AED?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Say_Hello-7C3AED?style=flat-square\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
----
+\<p align="center">
+&#x20; \<sub>Always building. Always experimenting. ✳\</sub>
+\</p>
 
-<sub>Always building. Always experimenting.</sub>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0891B2,50:312E81,100:111827&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:0891B2,50:312E81,100:111827\&height=3\&section=footer)" width="100%" />
+\</p>
