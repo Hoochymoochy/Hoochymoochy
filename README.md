@@ -1,20 +1,22 @@
 # Khayden Roberts
 
-**Building software that moves industries forward.**
+**Building technology at the intersection of AI, music, and creativity.**
 
-Full-stack engineer focused on AI infrastructure, legal technology, and interactive music platforms.
+Full-stack engineer focused on building ambitious products, intelligent systems, and experiences that bring technology closer to people.
 
-Currently building **Veritus**, a citation-backed AI platform designed for legal professionals.
+### Currently Building
 
-Long-term ambition: build technology that reshapes industries, not just apps.
+**01 / Braindance Discovery**
 
----
+An interactive music discovery platform built around DJ sets, underground sounds, and musical exploration. Making it easier to discover mixes, revisit moments, and build a personal connection with music.
 
-### Focus
+**02 / Braindance Studio**
 
-- **AI & Infrastructure** — Retrieval systems, distributed systems, intelligent applications.
-- **Full-Stack Engineering** — Scalable products, backend architecture, modern interfaces.
-- **Creative Technology** — Interactive music platforms and experimental software.
+A creative editing platform helping DJs, promoters, and labels transform long-form DJ footage into short-form content. Building tools that simplify editing, discovery, and content creation.
+
+### Engineering Interests
+
+AI Infrastructure · Distributed Systems · Full-Stack Development · Product Engineering · Creative Technology
 
 ### Tech Stack
 
