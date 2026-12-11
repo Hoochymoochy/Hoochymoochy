@@ -21,7 +21,7 @@ I build ambitious products and intelligent systems that bring technology closer 
   </tr>
 </table>
 
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=0e3zr17a4l7gvh2jer3svq4tq&cover_image=true&theme=novatorem&background_color=0F172A&bar_color=6366F1&border_radius=16&show_offline=false" alt="Now playing on Spotify" width="100%" />
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=0e3zr17a4l7gvh2jer3svq4tq&cover_image=true&theme=default&background_color=0F172A&bar_color=6366F1&border_radius=16&show_offline=false" alt="Recently played on Spotify" width="100%" />
 
 <img src="assets/focus-marquee.svg" alt="AI Infrastructure · Distributed Systems · Full-Stack Development · Product Engineering · Creative Technology" width="100%" />
 
