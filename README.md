@@ -34,10 +34,8 @@
 
 <br/>
 
-## Listening
-
 <p align="center">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_UID&cover_image=true&theme=default&background_color=0F172A&bar_color=6366F1&border_radius=16&show_offline=true" alt="Spotify now playing" />
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_UID&cover_image=true&theme=default&background_color=0F172A&bar_color=6366F1&border_radius=16&show_offline=false" alt="" />
 </p>
 
 <br/>
