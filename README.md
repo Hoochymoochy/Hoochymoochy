@@ -23,21 +23,11 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>Braindance Discovery</h4>
-      <sub><code>MUSIC DISCOVERY</code></sub>
-      <p>
-        An interactive platform for exploring DJ sets, underground sounds, and new music.
-        Easier to find mixes, revisit moments, and build a personal connection with what you hear.
-      </p>
+    <td width="50%" align="center">
+      <a href="https://YOUR-DISCOVERY-SITE.com"><img src="assets/card-discovery.svg" alt="Braindance Discovery" width="100%" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h4>Braindance Studio</h4>
-      <sub><code>CREATIVE TOOLS</code></sub>
-      <p>
-        An editing platform that helps DJs, promoters, and labels turn long-form
-        DJ footage into short-form content, with simpler editing and discovery.
-      </p>
+    <td width="50%" align="center">
+      <a href="https://YOUR-STUDIO-SITE.com"><img src="assets/card-studio.svg" alt="Braindance Studio" width="100%" /></a>
     </td>
   </tr>
 </table>
