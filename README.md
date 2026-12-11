@@ -24,13 +24,21 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://www.braindance.live/"><img src="assets/card-discovery.svg" alt="Braindance Discovery" width="100%" /></a>
+      <a href="https://YOUR-DISCOVERY-SITE.com"><img src="assets/card-discovery.svg" alt="Braindance Discovery" width="100%" /></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://www.braindanceoffical.space/"><img src="assets/card-studio.svg" alt="Braindance Studio" width="100%" /></a>
+      <a href="https://YOUR-STUDIO-SITE.com"><img src="assets/card-studio.svg" alt="Braindance Studio" width="100%" /></a>
     </td>
   </tr>
 </table>
+
+<br/>
+
+## Listening
+
+<p align="center">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=0e3zr17a4l7gvh2jer3svq4tq&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)&cover_image=true&theme=default&background_color=0F172A&bar_color=6366F1&border_radius=16&show_offline=true" alt="Spotify now playing" />
+</p>
 
 <br/>
 
