@@ -52,9 +52,8 @@
 
 ## Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,python,ts,js,react,nextjs,nodejs&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=aws,azure,cloudflare,vercel,postgres,supabase,sqlite,mysql,neo4j&theme=dark" />
+<p align="center">
+  <img src="assets/stack.svg" alt="Stack: Rust, Python, TypeScript, JavaScript, React, Next.js, Node.js, AWS, Azure, Cloudflare, Vercel, PostgreSQL, Supabase, SQLite, MySQL, Neo4j" width="100%" />
 </p>
 
 <br/>
