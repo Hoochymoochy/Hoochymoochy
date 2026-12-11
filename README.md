@@ -12,9 +12,9 @@
 <br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI_ENGINEERING-312E81?style=flat-square&labelColor=111827" />
-  <img src="https://img.shields.io/badge/CREATIVE_TECH-0E7490?style=flat-square&labelColor=111827" />
-  <img src="https://img.shields.io/badge/PRODUCT_BUILDING-6D28D9?style=flat-square&labelColor=111827" />
+  <img src="assets/badge-ai.svg" alt="AI Engineering" />&nbsp;
+  <img src="assets/badge-creative.svg" alt="Creative Tech" />&nbsp;
+  <img src="assets/badge-product.svg" alt="Product Building" />
 </p>
 
 <br/>
