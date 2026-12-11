@@ -35,7 +35,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_UID&cover_image=true&theme=default&background_color=0F172A&bar_color=6366F1&border_radius=16&show_offline=false" alt="" />
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=0e3zr17a4l7gvh2jer3svq4tq&cover_image=true&theme=default&background_color=0F172A&bar_color=6366F1&border_radius=16&show_offline=false" alt="" />
 </p>
 
 <br/>
