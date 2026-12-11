@@ -24,10 +24,10 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://YOUR-DISCOVERY-SITE.com"><img src="assets/card-discovery.svg" alt="Braindance Discovery" width="100%" /></a>
+      <a href="https://www.braindance.live/"><img src="assets/card-discovery.svg" alt="Braindance Discovery" width="100%" /></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://YOUR-STUDIO-SITE.com"><img src="assets/card-studio.svg" alt="Braindance Studio" width="100%" /></a>
+      <a href="https://www.braindanceoffical.space/"><img src="assets/card-studio.svg" alt="Braindance Studio" width="100%" /></a>
     </td>
   </tr>
 </table>
