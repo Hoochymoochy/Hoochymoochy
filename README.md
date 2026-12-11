@@ -37,14 +37,16 @@
 ## Listening
 
 <p align="center">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=0e3zr17a4l7gvh2jer3svq4tq&cover_image=true&theme=default&background_color=0F172A&bar_color=6366F1&border_radius=16&show_offline=true" alt="Spotify now playing" />
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_UID&cover_image=true&theme=default&background_color=0F172A&bar_color=6366F1&border_radius=16&show_offline=true" alt="Spotify now playing" />
 </p>
 
 <br/>
 
 ## Focus
 
-`AI Infrastructure` &nbsp;·&nbsp; `Distributed Systems` &nbsp;·&nbsp; `Full-Stack Development` &nbsp;·&nbsp; `Product Engineering` &nbsp;·&nbsp; `Creative Technology`
+<p align="center">
+  <img src="assets/focus-marquee.svg" alt="AI Infrastructure · Distributed Systems · Full-Stack Development · Product Engineering · Creative Technology" width="100%" />
+</p>
 
 <br/>
 
