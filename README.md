@@ -60,11 +60,7 @@
 
 ## Contact
 
-<p>
-  <a href="https://linkedin.com/in/khayden-roberts-5783b32b5/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:Khaydenroberts22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-312E81?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
+<p align="center">
+  <a href="https://linkedin.com/in/khayden-roberts-5783b32b5/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:Khaydenroberts22@gmail.com"><img src="assets/btn-email.svg" alt="Email" /></a>
 </p>
