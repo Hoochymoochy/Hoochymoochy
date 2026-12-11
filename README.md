@@ -1,64 +1,34 @@
-<h1 align="center">Khayden Roberts</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3500&pause=1200&color=0891B2&center=true&vCenter=true&width=560&height=28&lines=Full-stack+engineer;AI+%C2%B7+Music+%C2%B7+Creative+technology" alt="Full-stack engineer" />
-</p>
+# Khayden Roberts
 
-<p align="center">
-  I build ambitious products and intelligent systems<br/>
-  that bring technology closer to people.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3500&pause=1200&color=0891B2&center=true&vCenter=true&width=830&height=28&lines=Full-stack+engineer;AI+%C2%B7+Music+%C2%B7+Creative+technology" alt="Full-stack engineer" />
 
-<br/>
+I build ambitious products and intelligent systems that bring technology closer to people.
 
-<p align="center">
-  <img src="assets/badge-ai.svg" alt="AI Engineering" />&nbsp;
-  <img src="assets/badge-creative.svg" alt="Creative Tech" />&nbsp;
-  <img src="assets/badge-product.svg" alt="Product Building" />
-</p>
+<img src="assets/badge-ai.svg" alt="AI Engineering" />&nbsp;<img src="assets/badge-creative.svg" alt="Creative Tech" />&nbsp;<img src="assets/badge-product.svg" alt="Product Building" />
 
-<br/>
+</div>
 
-## Currently building
-
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" align="center">
+    <td width="50%" valign="top">
       <a href="https://www.braindance.live/"><img src="assets/card-discovery.svg" alt="Braindance Discovery" width="100%" /></a>
     </td>
-    <td width="50%" align="center">
+    <td width="50%" valign="top">
       <a href="https://www.braindanceoffical.space/"><img src="assets/card-studio.svg" alt="Braindance Studio" width="100%" /></a>
     </td>
   </tr>
 </table>
 
-<br/>
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=0e3zr17a4l7gvh2jer3svq4tq&cover_image=true&theme=novatorem&background_color=0F172A&bar_color=6366F1&border_radius=16&show_offline=false" alt="Now playing on Spotify" width="100%" />
 
-<p align="center">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=0e3zr17a4l7gvh2jer3svq4tq&cover_image=true&theme=default&background_color=0F172A&bar_color=6366F1&border_radius=16&show_offline=false" alt="" />
-</p>
+<img src="assets/focus-marquee.svg" alt="AI Infrastructure · Distributed Systems · Full-Stack Development · Product Engineering · Creative Technology" width="100%" />
 
-<br/>
+<img src="assets/stack.svg" alt="Stack: Rust, Python, TypeScript, JavaScript, React, Next.js, Node.js, AWS, Azure, Cloudflare, Vercel, PostgreSQL, Supabase, SQLite, MySQL, Neo4j" width="100%" />
 
-## Focus
+<div align="center">
 
-<p align="center">
-  <img src="assets/focus-marquee.svg" alt="AI Infrastructure · Distributed Systems · Full-Stack Development · Product Engineering · Creative Technology" width="100%" />
-</p>
+<a href="https://linkedin.com/in/khayden-roberts-5783b32b5/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;<a href="mailto:Khaydenroberts22@gmail.com"><img src="assets/btn-email.svg" alt="Email" /></a>
 
-<br/>
-
-## Stack
-
-<p align="center">
-  <img src="assets/stack.svg" alt="Stack: Rust, Python, TypeScript, JavaScript, React, Next.js, Node.js, AWS, Azure, Cloudflare, Vercel, PostgreSQL, Supabase, SQLite, MySQL, Neo4j" width="100%" />
-</p>
-
-<br/>
-
-## Contact
-
-<p align="center">
-  <a href="https://linkedin.com/in/khayden-roberts-5783b32b5/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:Khaydenroberts22@gmail.com"><img src="assets/btn-email.svg" alt="Email" /></a>
-</p>
+</div>
