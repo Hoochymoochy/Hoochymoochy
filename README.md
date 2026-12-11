@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:312E81,100:0891B2&height=2&section=header" width="100%" />
-</p>
-
 <h1 align="center">Khayden Roberts</h1>
 
 <p align="center">
@@ -72,8 +68,4 @@
   <a href="mailto:Khaydenroberts22@gmail.com">
     <img src="https://img.shields.io/badge/Email-312E81?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891B2,50:312E81,100:111827&height=2&section=footer" width="100%" />
 </p>
